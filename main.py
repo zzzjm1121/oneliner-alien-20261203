@@ -3,6 +3,8 @@
 
 Writes a single two-sentence one-star review of planet Earth,
 as filed by a disappointed alien tourist, to /output/entry.txt.
+The verdict itself is the entry: a complaint about the unusable
+shower and the towel charge, ending with a one-star rating.
 Standard library only; reads nothing from outside the repo.
 """
 import os
