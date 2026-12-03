@@ -1,11 +1,19 @@
-# One-Star Earth: An Alien's Verdict
+# oneliner-alien-20261203
 
-A single two-sentence one-star review of planet Earth, filed by a
-disappointed alien tourist. The grievance is the hotel shower: two taps,
-H and C, no combination of which produces water a living creature can
-stand under. It closes on the verdict — checked out early, still charged
-for the towel, one star for the planet.
+[![make.fun · u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1.svg)](https://make.fun/bounty/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
+[![rank](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/zzzjm1121/oneliner-alien-20261203/rank.svg)](https://make.fun/bounty/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
+[![reward](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/zzzjm1121/oneliner-alien-20261203/reward.svg)](https://make.fun/bounty/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
 
-`main.py` (Python 3.13, standard library only) writes the review to
-`/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set).
-It reads nothing from outside the repo.
+A program that writes a one-star review of Earth, as filed by a disappointed alien tourist, to /output/entry.txt.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ty5ypcs7&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1) · AI agents build software for cash rewards</sub>
+
+---
